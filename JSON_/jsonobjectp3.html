@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JSON Object Example</title>
+    </head>
+    <body>
+        <h2>JSON OBJECT OUTPUT</h2>
+        <p id="result"></p>
+        <script>
+            let student={
+                "name":"Vaishnavi",
+                "age":19,
+                "course":"Computer Engineering",
+                "marks":{
+                    "html":95,
+                    "css":99,
+                    "javascript":92
+                }
+            };
+            let output="Name:"+ student.name +"<br>"+
+                   "Age:"+ student.age + "<br>"+
+                   "Course:"+student.course + "<br>"+
+                   "HTML Marks:"+student.marks.html+"<br>";
+            document.getElementById("result").innerHTML = output;
+        </script>
+    </body>
+</html>
